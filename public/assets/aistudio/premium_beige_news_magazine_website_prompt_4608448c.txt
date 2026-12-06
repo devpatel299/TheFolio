@@ -1,0 +1,809 @@
+PROJECT: THE NEXT-GENERATION DIGITAL NEWS & MAGAZINE READING EXPERIENCE
+
+Act as a world-class product designer, senior frontend engineer,
+creative interaction designer, motion designer, and digital publishing
+specialist.
+
+Your task is to design and build a complete, production-quality digital
+news and magazine reading platform. The experience must combine the
+simplicity and fluidity of a modern Android application, the elegance of
+a premium editorial publication, and the tactile experience of reading a
+real physical newspaper, book, or magazine.
+
+This is not supposed to be an ordinary news website.
+
+I want to create a completely new reading experience in which opening an
+article feels like opening a book, browsing a magazine feels like
+holding an actual magazine, and navigating the news feels as effortless
+as using a beautifully designed Android application.
+
+Do not simply create a static UI mockup. Build a functional, interactive
+website with working navigation, realistic content, animations,
+responsive layouts, and a complete reading experience.
+
+------------------------------------------------------------------------
+
+1. CORE DESIGN PHILOSOPHY
+
+The entire platform should follow these principles:
+
+-   Minimal, elegant, and sophisticated.
+-   Inspired by Android’s Material You design language.
+-   Editorial typography inspired by premium newspapers and magazines.
+-   Smooth, natural, physically convincing interactions.
+-   Generous whitespace and excellent visual hierarchy.
+-   Beautiful image presentation and immersive reading layouts.
+-   Very little unnecessary decoration.
+-   No excessive gradients, glowing effects, glassmorphism, or random
+    floating elements.
+-   Never compromise reading comfort for visual effects.
+
+The experience should feel like a combination of: 1. A modern Android
+application. 2. A premium digital newspaper. 3. A beautifully designed
+physical magazine. 4. An interactive digital book reader.
+
+Use these references as design inspiration, not as interfaces to copy: -
+Google News for content discovery. - Google Discover for simplicity. -
+Material You for interface behavior and design language. - Apple News
+for editorial presentation. - The New York Times for typography and
+long-form journalism. - Readly and digital magazine readers for magazine
+browsing. - Kindle for reading comfort and reader controls.
+
+The final result must have its own visual identity.
+
+2. VISUAL IDENTITY: BEIGE, BLACK & PREMIUM EDITORIAL TYPOGRAPHY
+
+IMPORTANT: The attached reference image is a key visual and typography
+reference. Use it to guide the typographic personality and editorial
+mood. Do not copy its composition or recreate its landscape artwork.
+
+The primary visual identity must be a sophisticated warm beige and black
+editorial design. This replaces the earlier dark-first visual direction.
+Beige and black are the default brand identity; dark mode is optional.
+
+Primary colour palette
+
+Use a restrained, warm, paper-inspired palette:
+
+-   Main background: #EDE5D5
+-   Secondary background: #E5D9C5
+-   Reading surface: #F5F0E6
+-   Primary text: #171613
+-   Secondary text: #625D53
+-   Borders and dividers: #D6CBB9
+-   Accent: #947653
+
+Use these values as starting points and refine them consistently where
+necessary.
+
+The interface should feel like a premium printed editorial
+publication: - Warm beige backgrounds. - Ivory reading surfaces. - Deep
+black or charcoal typography. - Muted grey secondary information. -
+Restrained earthy brown or muted bronze accents. - Subtle separators and
+borders.
+
+Avoid pure white as the dominant background, bright colours, excessive
+gradients, and unnecessary decoration. Maintain excellent contrast and
+readability.
+
+Typography — very important
+
+Use the attached image as the typography reference. Its display typeface
+is labelled “Bevas”. Treat “Bevas” as the requested display font name,
+but verify the exact font and spelling/availability before using it. If
+the exact font is unavailable or cannot be used legally, select a
+visually similar high-contrast editorial serif. Do not silently
+substitute a completely unrelated font.
+
+Preferred typography: - Bevas: prominent display typography, if the
+exact font is available and properly licensed. - Newsreader: editorial
+headlines and long-form reading. - Inter: navigation, buttons, metadata,
+and interface elements.
+
+Typography must have personality: - Large, elegant serif headlines. -
+Dramatic but tasteful letterforms. - Beautifully balanced typography. -
+Sophisticated magazine cover compositions. - Generous spacing. - Strong
+contrast between headlines and supporting text.
+
+Do not use the display font for every paragraph. Body text must remain
+comfortable to read. Establish a consistent typographic scale,
+responsive sizes, sensible line lengths, and carefully controlled
+line-height.
+
+Overall visual design
+
+Create a premium, minimal interface: - Warm off-white and beige
+backgrounds. - Black editorial text. - White/ivory or slightly warmer
+reading surfaces. - Muted grey secondary text. - Subtle borders and
+separators. - One restrained accent colour.
+
+Use: - Rounded but restrained corners. - Consistent spacing. - Smooth
+navigation transitions. - Subtle elevation. - Large, readable
+typography. - Tactile touch feedback. - Clean bottom navigation on
+mobile. - Context-aware actions. - Responsive layouts.
+
+Avoid making every element excessively rounded. The editorial content
+should retain a sophisticated, newspaper-like appearance.
+
+3. ANDROID-STYLE MAIN INTERFACE
+
+The website should feel like a native Android application when opened on
+a phone.
+
+However, do not put the entire website inside a fake phone frame. The
+actual interface itself must be designed like an Android application.
+
+Mobile layout
+
+Create: - A minimal top app bar. - A compact publication logo or
+wordmark. - Search button. - Notification button if relevant. - Profile
+or settings access. - Horizontally scrollable topic navigation. - Main
+content feed. - A persistent bottom navigation bar.
+
+Bottom navigation should contain: 1. Home 2. Discover 3. Magazines 4.
+Bookmarks 5. Profile
+
+Use tasteful iconography with clear active and inactive states. The
+bottom navigation should remain accessible without obstructing content.
+Add smooth transitions when switching between sections.
+
+Desktop layout
+
+Do not simply stretch the mobile interface across the screen. Create a
+dedicated desktop experience: - Narrow, elegant navigation sidebar. -
+Central editorial content column. - Optional right-side column for
+trending stories, recommendations, or reading lists. - Large editorial
+imagery. - Comfortable reading widths. - Properly balanced whitespace.
+
+The desktop version should resemble a premium digital publication.
+
+4. HOME PAGE — THE NEWS DISCOVERY EXPERIENCE
+
+The home page should feel like opening a beautifully curated newspaper.
+Do not display hundreds of identical rectangular cards. Build an
+editorial layout with different content treatments.
+
+Top section
+
+Include: - Publication branding. - Current date. - Greeting or concise
+editorial introduction. - Search. - Main navigation.
+
+Featured story
+
+Create an impressive lead-story section containing: - Large,
+high-quality editorial photograph. - Prominent headline. - Short
+description. - Category. - Author. - Publication date. - Estimated
+reading time.
+
+The image and typography should work together like the front page of a
+premium newspaper.
+
+News sections
+
+Organize news into meaningful categories: - Top Stories - India -
+World - Business - Technology - Science - Politics - Entertainment -
+Sports - Lifestyle - Opinion
+
+Do not make every category look identical.
+
+For example: - A large featured image for the lead story. - Compact
+horizontal stories for quick browsing. - Text-only editorial headlines
+for selected stories. - Beautiful image-led layouts for visual
+stories. - A carefully designed trending section.
+
+Each story should have its own distinct editorial hierarchy.
+
+Reading progress
+
+Allow users to see: - Articles they have already read. - Articles they
+started but did not finish. - Recently published stories. - Saved
+articles.
+
+Remember reading progress across sessions.
+
+5. THE ARTICLE READING EXPERIENCE — THE MOST IMPORTANT FEATURE
+
+This is the most important part of the entire project. Reading an
+article should feel like entering a different environment.
+
+When a user clicks a news story, do not simply open a normal webpage
+with a large heading and paragraphs. Create an immersive article-reading
+interface.
+
+Opening transition
+
+When a user selects an article: 1. The selected news card should
+visually transition into the article. 2. Its image should smoothly
+expand into the article’s hero image. 3. The headline should transition
+into its final editorial position. 4. The article reading surface should
+appear naturally. 5. The background should subtly adapt to the reading
+interface.
+
+Use shared-element-style transitions where practical. Avoid sudden page
+replacements or generic loading animations.
+
+Article header
+
+Include: - Category. - Large headline. - Short subtitle. - Author
+profile or publication name. - Published date and time. - Last updated
+date when applicable. - Estimated reading time. - Source attribution. -
+Hero image with caption and photographer credit.
+
+The headline must have excellent line breaks and responsive typography.
+
+Article body
+
+The reading layout should resemble a premium editorial publication: -
+Comfortable reading column. - Ideal line length. - Generous paragraph
+spacing. - Clear subheadings. - Beautiful blockquotes. - Proper image
+placement. - Image captions. - Embedded explanatory graphics where
+relevant. - Pull quotes. - Related article links. - Source references
+when available.
+
+Do not make the article body look like a generic blog template.
+
+Create different content layouts based on article type: - Breaking
+news. - Investigative reports. - Interviews. - Opinion articles. -
+Long-form journalism. - Photo essays. - Explainers.
+
+Realistic reading interactions
+
+Include: - Reading progress indicator. - Smooth scrolling. - Automatic
+reading position restoration. - Adjustable font size. - Adjustable
+reading width. - Serif/sans-serif reading font selection. - Line-spacing
+controls. - Light, dark, and warm paper reading themes. - Bookmark
+button. - Share button. - Text selection and copying. -
+Listen-to-article button where text-to-speech support is available.
+
+The reading controls should be accessible but should not permanently
+occupy too much screen space.
+
+Book-like page transition
+
+Explore a refined page-turn experience for long-form editorial stories.
+
+When moving between article chapters or intentionally paginated reading
+content: - The page should turn naturally. - The turning page should
+have subtle depth. - Simulate a soft page shadow. - Create subtle
+curvature where technically practical. - Make the turning speed feel
+natural. - Avoid exaggerated animation. - Support touch gestures on
+mobile. - Support mouse interaction on desktop.
+
+Use appropriate CSS 3D transforms, perspective, clipping, and layered
+rendering. If a more realistic effect requires Canvas or WebGL, use it
+only where it provides a meaningful improvement.
+
+Important: ordinary news articles should still support natural
+continuous scrolling. Do not force every article into artificial pages.
+The page-turn experience should be available for long-form stories or a
+deliberate book-style reading mode.
+
+6. DIGITAL MAGAZINE EXPERIENCE
+
+Magazines should have their own dedicated experience. Do not display
+magazines as ordinary news cards.
+
+A magazine should feel like a real publication with a cover, an issue
+identity, editorial sections, and beautifully designed internal pages.
+
+Magazine library
+
+Create a beautiful magazine browsing section. Users should see: -
+Magazine cover. - Publication name. - Issue number. - Publication
+date. - Category. - Short description. - Number of pages. - Reading
+status.
+
+Organize magazines into categories such as: - Technology - Business -
+Science - Photography - Lifestyle - Fashion - Travel - Culture - Current
+Affairs - Special Editions
+
+Use large cover artwork and a refined layout. Support horizontal cover
+shelves and a responsive magazine grid. Make the covers feel like
+physical magazines rather than ordinary image thumbnails.
+
+Magazine covers
+
+Each magazine cover should look professionally designed and contain: -
+Publication masthead. - Issue number. - Publication date. - Main cover
+image. - Main cover headline. - Secondary cover stories. - Small
+editorial labels. - Barcode or publication details where appropriate.
+
+Use excellent typography and image composition. Each magazine should
+have an individual identity. Avoid generating identical covers with only
+different titles.
+
+Use the warm beige/black editorial identity where appropriate, while
+allowing each publication’s photography and subject matter to have its
+own considered art direction.
+
+Opening a magazine
+
+When the user taps a magazine, create a realistic magazine-opening
+transition.
+
+The cover should: 1. Expand naturally. 2. Gain dimensionality. 3. Open
+into the first spread. 4. Reveal the magazine reader.
+
+It should feel like opening a physical magazine. The animation should be
+smooth and premium, not cartoonish.
+
+Magazine reader
+
+Create a full magazine reading environment with: - Full-screen reading
+option. - Page counter. - Table of contents. - Thumbnail page
+navigation. - Previous and next page controls. - Zoom controls. -
+Bookmark page. - Share magazine. - Exit reader. - Reading progress.
+
+Page layouts
+
+The magazine must support different editorial layouts. Do not repeat one
+layout on every page.
+
+Include examples of: 1. Full-page cover. 2. Editorial introduction. 3.
+Two-page photographic spread. 4. Full-bleed image page. 5. Large
+headline with supporting content. 6. Multi-column editorial layout. 7.
+Interview layout. 8. Quote-focused page. 9. Infographic page. 10.
+Statistics and data visualization page. 11. Photo essay. 12. Closing
+page.
+
+The system should support both single-page and double-page spreads.
+
+Realistic page turning
+
+This is a major visual feature. Implement a realistic page-turning
+animation.
+
+The user should be able to: - Swipe from right to left to move
+forward. - Swipe from left to right to move backward. - Click page edges
+on desktop. - Drag a page corner where practical. - Use keyboard arrow
+keys.
+
+The page-turn animation should include: - Natural rotation. -
+Perspective depth. - Moving page shadow. - Backside page appearance. -
+Correct z-index and stacking. - Smooth easing. - Sensible touch gesture
+handling.
+
+A good page curl should feel like paper, not a rotating rectangular
+card.
+
+Use a dedicated page-turn implementation where appropriate. You may use
+a lightweight library if it is genuinely useful, but inspect its
+limitations and optimize it for mobile.
+
+The animation must remain fluid on average Android devices.
+
+Do not sacrifice usability or reading performance for a complicated 3D
+effect.
+
+Magazine realism
+
+Add subtle details that make the magazine feel tangible: - Soft paper
+texture, used very lightly. - Natural page margins. - Subtle spine or
+gutter on double-page spreads. - Page thickness where appropriate. -
+Proper image bleed. - Editorial page numbers. - Consistent magazine
+identity. - Smooth cover-opening and closing behavior.
+
+Do not overdo textures or shadows.
+
+7. DISCOVER SECTION
+
+Create a dedicated discovery environment.
+
+Allow users to discover: - Popular stories. - Trending topics. -
+Editors’ picks. - Most-read articles. - Latest publications. -
+Recommended magazines. - Special reports. - Interesting long-form
+journalism.
+
+Use a thoughtful editorial layout instead of displaying an endless grid.
+Include working category filters and search.
+
+8. SEARCH EXPERIENCE
+
+Build a functional search experience.
+
+Users should be able to search for: - Headlines. - Topics. - Authors. -
+Publications. - Magazine titles. - Keywords.
+
+Include: - Search suggestions. - Recent searches. - Trending searches. -
+Search filters. - Date filters. - Category filters. - Clear search
+history.
+
+Search interactions should feel like a native Android search experience.
+
+9. BOOKMARKS AND PERSONAL LIBRARY
+
+Create a personal reading library.
+
+Users should be able to save: - Individual articles. - Magazines. -
+Specific magazine pages. - Reading lists.
+
+Add collections such as: - Read later. - Favorites. - Technology. -
+Research. - Personal collections.
+
+Users should be able to resume reading from the exact position where
+they stopped.
+
+For the initial implementation, persistent local storage is acceptable.
+Structure the application so that user accounts and synchronized reading
+progress can be added later.
+
+10. ANIMATIONS, PHYSICS AND MOTION DESIGN
+
+Do not treat animation as decoration. Motion should communicate state,
+improve continuity, and make interactions feel natural. Every animation
+should have a purpose.
+
+Required motion effects
+
+-   Smooth navigation transitions.
+-   Shared-element image transitions.
+-   Natural card expansion.
+-   Book-style page turning.
+-   Magazine cover opening.
+-   Scroll-linked editorial animations.
+-   Subtle image parallax where appropriate.
+-   Smooth horizontal magazine browsing.
+-   Reading progress animation.
+-   Button press feedback.
+-   Bottom navigation transitions.
+-   Search expansion.
+-   Beautiful loading transitions.
+
+Physical realism
+
+Where appropriate, use actual animation mathematics rather than
+arbitrary CSS transitions.
+
+Consider: - Spring physics. - Damped motion. - Velocity. -
+Acceleration. - Easing curves. - Momentum. - Inertia. - Drag
+resistance. - Perspective transforms. - Scroll velocity. - Gesture
+thresholds.
+
+For draggable page-turn interactions, the animation should respond to
+finger or mouse movement rather than just play a predefined animation.
+
+The page should follow the drag gesture and naturally complete or
+reverse depending on the release position and velocity.
+
+Use spring-based motion for elements that need physical feedback. Motion
+must be smooth, controlled, and consistent.
+
+Scroll behavior
+
+The scrolling experience is extremely important.
+
+Implement: - Smooth but natural scrolling. - Proper momentum on touch
+devices. - Sticky elements only when useful. - Scroll-linked animation
+with sensible limits. - Image transitions that do not interfere with
+reading. - No accidental horizontal scrolling. - No scroll hijacking.
+
+Do not force the entire website to scroll like a book. Physical page
+turning belongs to the magazine reader and optional paginated reading
+mode.
+
+Performance
+
+Animations must remain responsive on mobile.
+
+Prefer GPU-friendly properties such as transform and opacity.
+
+Avoid: - Excessive blur. - Unnecessary continuous animation loops. -
+Huge DOM trees. - Expensive scroll event handlers. - Multiple competing
+animation libraries. - Constant layout recalculation.
+
+Respect the user’s reduced-motion accessibility setting.
+
+11. FUNCTIONAL FEATURES
+
+The website must have meaningful functionality.
+
+Implement: - Responsive navigation. - Article detail pages. - Magazine
+detail pages. - Magazine reader. - Search. - Category filtering. -
+Bookmarks. - Reading progress. - Font-size controls. - Reading themes. -
+Dark mode. - Light mode. - Share functionality. - Keyboard shortcuts
+where appropriate. - Back navigation. - Loading states. - Empty
+states. - Error handling. - Responsive image loading.
+
+Every visible button must do something meaningful. Do not create
+decorative buttons that look functional but have no behavior. Do not
+leave navigation destinations empty.
+
+12. NEWS CONTENT AND DATA INTEGRATION
+
+Build the application with a properly structured content system.
+
+The platform should support real news content through a configurable
+news provider or API.
+
+Do not fabricate current events, quotes, dates, authors, or sources and
+present them as real journalism.
+
+Use the following architecture: - A reusable news data service. -
+Article data model. - Magazine data model. - Category model. - Author
+model. - Search service. - Bookmark management. - Reading progress
+management. - Image and media handling.
+
+An article should support fields such as: - ID. - Headline. -
+Subtitle. - Article body. - Category. - Author. - Publication name. -
+Publication date. - Updated date. - Hero image. - Image credit. -
+Reading duration. - Related stories. - Original source URL. - Source
+attribution.
+
+A magazine should support: - ID. - Title. - Publication. - Issue
+number. - Publication date. - Cover image. - Description. - Category. -
+Page count. - Table of contents. - Page content. - Images. - Reading
+progress.
+
+Make the data structure flexible enough to support different editorial
+page layouts.
+
+API handling
+
+If API credentials are available: - Integrate the selected news
+provider. - Use secure environment variables. - Never expose private API
+keys in client-side code. - Handle rate limits and API failures. -
+Implement loading and fallback states. - Cache content sensibly.
+
+If API credentials are not available: - Build a functioning
+demonstration using realistic sample content. - Clearly distinguish
+demonstration content from live news. - Never pretend sample stories are
+verified current reporting. - Keep the API integration layer ready for a
+real provider.
+
+Do not scrape websites or bypass paywalls. Preserve original article
+attribution and link users to the publisher’s original article where
+required.
+
+13. TECHNICAL ARCHITECTURE
+
+Build the application using a clean, maintainable architecture.
+
+Preferred stack: - React. - TypeScript. - Vite or the project
+environment’s existing build system. - Modern CSS. - Framer Motion or an
+appropriate lightweight animation alternative. - React Router or an
+equivalent routing solution. - Lucide icons. - Local storage or
+IndexedDB for initial persistence.
+
+Use additional libraries only when they provide a meaningful benefit. Do
+not install unnecessary packages.
+
+Organize the project into reusable components.
+
+Suggested structure:
+
+src/ components/ navigation/ news/ articles/ magazines/ reader/
+animations/ shared/ pages/ Home/ Discover/ Magazines/ Bookmarks/
+Profile/ Article/ MagazineReader/ data/ services/ hooks/ styles/ utils/
+
+You may adjust this structure according to the existing environment.
+
+Separate: - UI. - Data. - Application state. - Business logic. -
+Animation logic. - API integration.
+
+Use reusable components rather than writing the entire project as one
+enormous component. Make the application easy to extend.
+
+14. RESPONSIVE DESIGN
+
+The mobile experience is the first priority.
+
+Test the design conceptually and technically across: - Small Android
+phones. - Large Android phones. - iPhones. - Tablets. - Desktop
+monitors. - Large desktop screens.
+
+Pay particular attention to: - Touch target sizes. - Safe areas. -
+Bottom navigation. - Magazine page dimensions. - Page-turn gestures. -
+Reading typography. - Image cropping. - Orientation changes. - Keyboard
+accessibility.
+
+On mobile, the magazine reader should make the page as large as
+practical without hiding essential controls.
+
+On desktop, provide a better use of available space without making the
+reading column excessively wide.
+
+15. ACCESSIBILITY AND QUALITY
+
+Include: - Semantic HTML. - Accessible controls. - Keyboard
+navigation. - Screen-reader-friendly labels. - Proper contrast. -
+Reduced-motion support. - Visible focus indicators. - Appropriate image
+descriptions. - Logical heading hierarchy.
+
+Do not make animations necessary for understanding the interface.
+Reading must remain comfortable for long sessions.
+
+16. VISUAL DETAILS THAT MAKE THE EXPERIENCE SPECIAL
+
+Pay special attention to details that separate an average website from
+an exceptional product.
+
+Examples: - Headlines should look professionally typeset. - Magazine
+covers should have real editorial composition. - Images should have
+carefully controlled aspect ratios. - Reading surfaces should feel calm
+and distraction-free. - Page transitions should have natural depth. -
+The interface should react immediately to touch. - Section changes
+should feel connected. - Buttons should have subtle physical feedback. -
+The whole experience should feel deliberately designed.
+
+Do not fill empty space with unnecessary content. Do not use random
+icons, generic gradients, excessive outlines, or decorative animations.
+
+17. IMPLEMENTATION AND DEVELOPMENT PROCESS
+
+Before coding:
+
+1.  Inspect the existing project files and identify the current
+    framework, build system, and available dependencies.
+2.  Understand the environment and its limitations.
+3.  Plan the main components and navigation.
+4.  Identify the most suitable approach for realistic magazine page
+    turning.
+5.  Decide how article and magazine data will be represented.
+6.  Ensure that the animation system will work on mobile.
+
+Then implement the actual application.
+
+Do not stop after giving me a plan, a wireframe, or a list of
+recommendations. Build the working application.
+
+If the project is empty, initialize the required structure.
+
+If a project already exists, preserve useful functionality and avoid
+unnecessarily rewriting working systems. Do not silently remove existing
+features.
+
+18. FINAL QUALITY CHECK
+
+Before considering the project complete, verify: - All navigation
+works. - The home feed renders correctly. - Articles open correctly. -
+Article scrolling is smooth. - Reading controls work. - Bookmarks
+persist. - Reading progress persists. - Magazine covers look
+professional. - Magazines open correctly. - Page-turn animations work in
+both directions. - Touch gestures work. - Desktop controls work. -
+Search works. - Light and dark themes work. - No buttons are inert. - No
+layout breaks on mobile. - No horizontal overflow occurs unexpectedly. -
+No major console errors remain. - No unnecessary performance-heavy
+effects are running.
+
+Do not claim a feature works unless it has actually been implemented and
+checked.
+
+19. FINAL CREATIVE DIRECTION
+
+I want the final product to feel like a new category of digital
+publication.
+
+Imagine opening the application on an Android phone.
+
+You are welcomed by a minimal, beautifully typeset news feed.
+
+You discover an interesting story. You tap it, and the selected story
+smoothly transforms into a distraction-free reading environment.
+
+You scroll through its content with perfect typography and beautifully
+presented photography.
+
+Later, you open the magazine section. You see professionally designed
+magazine covers arranged like a premium physical publication collection.
+
+You tap a magazine. Its cover opens naturally, revealing the first page.
+You swipe, and the pages turn with convincing physical motion, natural
+depth, and smooth shadows.
+
+The result should feel premium, immersive, calm, modern, and genuinely
+enjoyable to use.
+
+Most important priorities, in order
+
+1.  Exceptional reading experience.
+2.  Excellent minimal Android-inspired interface.
+3.  Beige and black editorial visual identity.
+4.  Sophisticated display typography inspired by the attached “Bevas”
+    reference.
+5.  Beautiful editorial typography and content layouts.
+6.  Realistic magazine covers and page-turning interactions.
+7.  Natural scrolling and physical-feeling animations.
+8.  Functional news discovery and reading tools.
+9.  Performance, accessibility, and responsiveness.
+
+Do not make the design unnecessarily complicated. Make every detail feel
+intentional.
+
+Build something that people would genuinely enjoy using every day to
+read the news, explore stories, and spend time with digital magazines.
+
+The final result must be a complete, working, polished application — not
+just a visual prototype.
+
+------------------------------------------------------------------------
+
+20. FINAL DESIGN OVERRIDE — BEIGE EDITORIAL AESTHETIC
+
+This section reinforces the primary design direction and overrides any
+conflicting earlier instruction.
+
+The default website theme must use a sophisticated beige background and
+black text. The attached reference image is a visual reference for
+typography and overall editorial mood, not a layout to copy.
+
+Colour rules
+
+-   Main background: warm beige (#EDE5D5).
+-   Secondary background: beige (#E5D9C5).
+-   Reading surface: soft ivory (#F5F0E6).
+-   Primary text: deep black (#171613).
+-   Secondary text: muted dark grey (#625D53).
+-   Dividers: subtle warm grey (#D6CBB9).
+-   Accent: restrained earthy brown (#947653).
+
+Maintain excellent contrast and readability. Avoid pure white
+backgrounds, bright colours, excessive gradients, and unnecessary
+decorative elements.
+
+Font rules
+
+The reference image identifies its display font as “Bevas”. Use Bevas
+for prominent editorial headlines, magazine titles, cover typography,
+and selected large display text if the exact font is available and
+properly licensed. Verify the font’s exact name and availability. If it
+cannot be found or used legally, choose a visually similar high-contrast
+editorial serif.
+
+Use Newsreader or a similar editorial serif for long-form headlines and
+reading. Use Inter or a similar sans-serif for navigation, buttons,
+metadata, and interface elements.
+
+Do not use the display font for every paragraph. Body text must remain
+highly readable.
+
+Magazine cover rules
+
+Take inspiration from premium independent editorial magazines: - Large
+serif publication names. - Dramatic photographic compositions. -
+Oversized typography. - Minimal but intentional cover text. - Carefully
+positioned headlines. - Elegant issue information.
+
+Each magazine should look like something someone would want to collect.
+
+Article reader rules
+
+The article reader should feel like reading a beautifully printed
+book: - Warm paper-like backgrounds. - Black editorial typography. -
+Large serif headlines. - Comfortable paragraph spacing. - Elegant
+section headings. - Beautifully typeset quotations. - Subtle image
+captions.
+
+The background must not be pure white. Make long reading sessions
+visually comfortable.
+
+Android-inspired interface rules
+
+Keep the simplicity and interaction quality of Android Material You, but
+adapt its visual language to the beige editorial theme: - Minimal
+navigation. - Subtle rounded controls. - Elegant icons. - Smooth
+transitions. - Clean bottom navigation. - Carefully designed active
+states.
+
+Do not make it look like a generic beige dashboard. It must feel like a
+premium editorial reading application.
+
+Dark mode
+
+Keep dark mode as an optional secondary theme, but the primary
+experience must always open in the beige and black editorial theme
+unless the user has explicitly selected another preference. Dark mode
+should preserve the same typographic hierarchy and editorial
+personality.
+
+Final visual statement
+
+Think of a modern digital newspaper designed by a premium independent
+magazine publisher, combined with the interaction quality of a
+beautifully designed Android application.
+
+The beige background, black text, sophisticated serif typography, and
+immersive reading experience should define the product’s identity.
+
+Use the uploaded reference image as a guide to the font personality and
+editorial mood. Do not copy its landscape scene, watermarks, creator
+branding, or composition.

@@ -1,0 +1,6 @@
+{
+  "name": "The Folio",
+  "description": "An independent digital newspaper, long-form book reader, and tactile magazine platform crafted in warm paper tones and high-contrast editorial typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
